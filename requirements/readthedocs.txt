@@ -4,4 +4,4 @@ pillow
 pydantic
 torch
 transformers
-urllib3<2.0.0
+urllib3<3.0.0
